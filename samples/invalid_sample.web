@@ -1,0 +1,37 @@
+from flask import Flask
+
+app = Flask(__name__)
+
+products = [
+    {"name": "Laptop", "price": 1000},
+    {"name": "Phone", "price": 500}
+]
+
+@app.route("/products")
+def products_page():
+return render_template("products.html", products=missingProducts)
+
+@app.route("/products")
+def products_page():
+return render_template("products", products=products)
+
+<html>
+    <head>
+        <title>Products</title>
+        <style>
+            .unused {
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card" id="main">
+            {% for product in products %}
+                <p>{{ product.discount }}</p>
+            {% endfor %}
+            {% for item in items %}
+                <p>{{ item.name }}</p>
+            {% endfor %}
+        </div>
+    </body>
+</html>

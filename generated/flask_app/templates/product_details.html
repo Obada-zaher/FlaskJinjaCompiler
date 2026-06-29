@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Product Details{% endblock %}
+{% block content %}
+<article class="details-card">
+    <h1>{{ product.name }}</h1>
+    <dl>
+        <dt>ID</dt>
+        <dd>{{ product.id }}</dd>
+        <dt>Name</dt>
+        <dd>{{ product.name }}</dd>
+        <dt>Price</dt>
+        <dd>${{ product.price }}</dd>
+    </dl>
+    <div class="actions">
+        <a class="button" href="{{ url_for('products_page') }}">Back to Products</a>
+        <form method="post" action="{{ url_for('delete_product', product_id=product.id) }}">
+            <button class="button danger" type="submit">Delete</button>
+        </form>
+    </div>
+</article>
+{% endblock %}

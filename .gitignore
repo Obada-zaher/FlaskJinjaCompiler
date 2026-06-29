@@ -1,0 +1,18 @@
+out/
+.idea/
+*.class
+*.log
+
+# VS Code optional
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache from generated Flask app
+__pycache__/
+*.pyc
+
+# Keep generated app if you want friends to test UI directly
+# generated/

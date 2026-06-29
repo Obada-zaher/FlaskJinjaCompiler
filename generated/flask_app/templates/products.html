@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Products{% endblock %}
+{% block content %}
+<div class="generated-actions">
+    <a class="button primary" href="{{ url_for('add_product') }}">Add Product</a>
+</div>
+<h1>
+    Product List
+</h1>
+{% for product in products %}
+    <div class="product">
+        {{ product.name }}
+        -
+        {{ product.price }}
+        <div class="generated-product-actions">
+            <a class="button" href="{{ url_for('product_details', product_id=product.id) }}">Details</a>
+            <form method="post" action="{{ url_for('delete_product', product_id=product.id) }}">
+                <button class="button danger" type="submit">Delete</button>
+            </form>
+        </div>
+    </div>
+{% endfor %}
+{% endblock %}
