@@ -110,8 +110,62 @@ input {
 }
 
 /* CSS rules extracted from the source template. */
+body {
+    background: #f5f5f5;
+    color: #111111;
+    margin: 0px;
+    padding: 0px;
+    font-size: 16px;
+}
+
+#main {
+    background: #ffffff;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #dddddd;
+}
+
+.hero {
+    background: #111827;
+    color: #ffffff;
+    margin: 0px;
+    padding: 20px;
+    border: 1px solid #111827;
+}
+
 .product {
-    color: blue;
+    background: #ffffff;
+    color: #111111;
     margin: 10px;
+    padding: 15px;
+    border: 1px solid #cccccc;
+}
+
+.price {
+    color: #0f766e;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+}
+
+.category {
+    color: #2563eb;
+    margin: 5px;
+    padding: 5px;
+    font-size: 14px;
+}
+
+.stock {
+    color: #16a34a;
+    margin: 5px;
+    padding: 5px;
+    font-size: 14px;
+}
+
+.empty {
+    color: #dc2626;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #dc2626;
 }
 

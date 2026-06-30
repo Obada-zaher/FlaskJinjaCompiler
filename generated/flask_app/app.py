@@ -5,8 +5,10 @@ from flask import Flask, render_template, request, redirect, url_for
 app = Flask(__name__)
 
 products = [
-    {"id": 1, "name": "Laptop", "price": 3},
-    {"id": 2, "name": "Mouse", "price": 25}
+    {"id": 1, "name": "Laptop", "price": 1200, "category": "Electronics", "stock": 8},
+    {"id": 2, "name": "Mouse", "price": 25, "category": "Accessories", "stock": 30},
+    {"id": 3, "name": "Keyboard", "price": 75, "category": "Accessories", "stock": 14},
+    {"id": 4, "name": "Monitor", "price": 300, "category": "Electronics", "stock": 5}
 ]
 
 @app.route("/")
